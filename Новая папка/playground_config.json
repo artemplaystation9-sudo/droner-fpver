@@ -1,0 +1,83 @@
+{
+  "schema": [
+    {
+      "name": "cruiseSpeed",
+      "type": "number",
+      "label": "Крейсерская скорость",
+      "default": 44,
+      "min": 20,
+      "max": 68,
+      "step": 1
+    },
+    {
+      "name": "boostSpeedMultiplier",
+      "type": "number",
+      "label": "Множитель форсажа",
+      "default": 1.7,
+      "min": 1.2,
+      "max": 2.5,
+      "step": 0.05
+    },
+    {
+      "name": "mouseSensitivity",
+      "type": "number",
+      "label": "Чувствительность мыши",
+      "default": 1.2,
+      "min": 0.4,
+      "max": 2.5,
+      "step": 0.05
+    },
+    {
+      "name": "invertMouseY",
+      "type": "boolean",
+      "label": "Инверсия мыши по Y",
+      "default": false
+    },
+    {
+      "name": "blastRadius",
+      "type": "number",
+      "label": "Радиус подрыва",
+      "default": 11.5,
+      "min": 6,
+      "max": 18,
+      "step": 0.5
+    },
+    {
+      "name": "batteryDrainPerSec",
+      "type": "number",
+      "label": "Расход батареи (%/с)",
+      "default": 1.1,
+      "min": 0.3,
+      "max": 5,
+      "step": 0.1
+    },
+    {
+      "name": "infantryFireDamage",
+      "type": "number",
+      "label": "Урон пули пехоты",
+      "default": 14,
+      "min": 5,
+      "max": 35,
+      "step": 1
+    },
+    {
+      "name": "screenShakeIntensity",
+      "type": "number",
+      "label": "Тряска камеры",
+      "default": 1.0,
+      "min": 0,
+      "max": 1.8,
+      "step": 0.1
+    }
+  ],
+  "values": {
+    "cruiseSpeed": 44,
+    "boostSpeedMultiplier": 1.7,
+    "mouseSensitivity": 1.2,
+    "invertMouseY": false,
+    "blastRadius": 11.5,
+    "batteryDrainPerSec": 1.1,
+    "infantryFireDamage": 14,
+    "screenShakeIntensity": 1.0
+  }
+}
